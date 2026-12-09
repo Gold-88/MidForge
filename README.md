@@ -29,9 +29,9 @@
 
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/popup-uk.png" width="270" alt="MidForge popup — Ukrainian UI"></td>
-    <td align="center"><img src="docs/screenshots/popup-en.png" width="270" alt="MidForge popup — English UI"></td>
-    <td align="center"><img src="docs/screenshots/support.png" width="270" alt="MidForge support sheet"></td>
+    <td align="center"><img src="docs/screenshot/popup-uk.png" width="270" alt="MidForge popup — Ukrainian UI"></td>
+    <td align="center"><img src="docs/screenshot/popup-en.png" width="270" alt="MidForge popup — English UI"></td>
+    <td align="center"><img src="docs/screenshot/support.png" width="270" alt="MidForge support sheet"></td>
   </tr>
   <tr>
     <td align="center"><sub>🇺🇦 Інтерфейс українською</sub></td>
