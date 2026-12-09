@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="MidForge signal chain">
+  <rect width="1200" height="200" rx="16" fill="#0c1018"/>
+  <rect x="1" y="1" width="1198" height="198" rx="15" fill="none" stroke="#2a3348" stroke-width="2"/>
+
+  <text x="36" y="34" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="13" letter-spacing="2.5" fill="#8b94a8">ЛАНЦЮЖОК ОБРОБКИ · SIGNAL CHAIN</text>
+
+  <g font-family="system-ui, Segoe UI, Roboto, sans-serif" text-anchor="middle">
+    <rect x="36" y="58" width="168" height="90" rx="12" fill="#161d2b" stroke="#29d8ff" stroke-width="1.6"/>
+    <text x="120" y="96" font-size="15" font-weight="700" fill="#29d8ff">HPF</text>
+    <text x="120" y="118" font-size="11" fill="#8b94a8">20–250 Hz</text>
+    <text x="120" y="172" font-size="10.5" font-family="ui-monospace, Consolas, monospace" fill="#8b94a8">гул геть · rumble out</text>
+
+    <rect x="228" y="58" width="168" height="90" rx="12" fill="#161d2b" stroke="#a78bfa" stroke-width="1.6"/>
+    <text x="312" y="96" font-size="15" font-weight="700" fill="#a78bfa">MID / SIDE</text>
+    <text x="312" y="118" font-size="11" fill="#8b94a8">center · sides</text>
+    <text x="312" y="172" font-size="10.5" font-family="ui-monospace, Consolas, monospace" fill="#8b94a8">голос вперед · voice up</text>
+
+    <rect x="420" y="58" width="168" height="90" rx="12" fill="#161d2b" stroke="#46e08c" stroke-width="1.6"/>
+    <text x="504" y="96" font-size="15" font-weight="700" fill="#46e08c">PRESENCE EQ</text>
+    <text x="504" y="118" font-size="11" fill="#8b94a8">0.8–6 kHz</text>
+    <text x="504" y="172" font-size="10.5" font-family="ui-monospace, Consolas, monospace" fill="#8b94a8">розбірливість · clarity</text>
+
+    <rect x="612" y="58" width="168" height="90" rx="12" fill="#161d2b" stroke="#ff7a1a" stroke-width="1.6"/>
+    <text x="696" y="96" font-size="15" font-weight="700" fill="#ff7a1a">COMPRESSOR</text>
+    <text x="696" y="118" font-size="11" fill="#8b94a8">up + down · makeup</text>
+    <text x="696" y="172" font-size="10.5" font-family="ui-monospace, Consolas, monospace" fill="#8b94a8">тихе вгору · quiet lift</text>
+
+    <rect x="804" y="58" width="168" height="90" rx="12" fill="#161d2b" stroke="#ffc233" stroke-width="1.6"/>
+    <text x="888" y="96" font-size="15" font-weight="700" fill="#ffc233">MASTER</text>
+    <text x="888" y="118" font-size="11" fill="#8b94a8">±12 dB</text>
+    <text x="888" y="172" font-size="10.5" font-family="ui-monospace, Consolas, monospace" fill="#8b94a8">гучність · trim</text>
+
+    <rect x="996" y="58" width="168" height="90" rx="12" fill="#161d2b" stroke="#ff4d6d" stroke-width="1.6"/>
+    <text x="1080" y="96" font-size="15" font-weight="700" fill="#ff4d6d">LIMITER</text>
+    <text x="1080" y="118" font-size="11" fill="#8b94a8">5 ms lookahead</text>
+    <text x="1080" y="172" font-size="10.5" font-family="ui-monospace, Consolas, monospace" fill="#8b94a8">стеля · ceiling</text>
+  </g>
+
+  <g stroke="#8b94a8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M210 97 L220 103 L210 109"/>
+    <path d="M402 97 L412 103 L402 109"/>
+    <path d="M594 97 L604 103 L594 109"/>
+    <path d="M786 97 L796 103 L786 109"/>
+    <path d="M978 97 L988 103 L978 109"/>
+  </g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="MidForge — кузня звуку / sound forge">
+  <defs>
+    <linearGradient id="ember" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff7a1a"/>
+      <stop offset="1" stop-color="#ffb347"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c1018"/>
+      <stop offset="1" stop-color="#141a26"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff7a1a" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#29d8ff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#29d8ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="340" rx="18" fill="url(#bg)"/>
+  <ellipse cx="1120" cy="20" rx="420" ry="260" fill="url(#glow)"/>
+  <ellipse cx="60" cy="330" rx="380" ry="220" fill="url(#cool)"/>
+  <rect x="1" y="1" width="1278" height="338" rx="17" fill="none" stroke="#2a3348" stroke-width="2"/>
+
+  <g transform="translate(56,106)">
+    <rect width="128" height="128" rx="30.7" fill="#0c1018"/>
+    <rect x="4.8" y="4.8" width="118.4" height="118.4" rx="26.1" fill="none" stroke="url(#ember)" stroke-width="9.6"/>
+    <g fill="url(#ember)">
+      <rect x="26.88" y="47.03" width="12.8" height="33.95" rx="6.4"/>
+      <rect x="47.36" y="36.05" width="12.8" height="55.91" rx="6.4"/>
+      <rect x="67.84" y="26.06" width="12.8" height="75.88" rx="6.4"/>
+      <rect x="88.32" y="42.04" width="12.8" height="43.93" rx="6.4"/>
+    </g>
+  </g>
+
+  <text x="224" y="152" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="62" font-weight="800" letter-spacing="10" fill="url(#ember)">MIDFORGE</text>
+  <text x="226" y="188" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="16" letter-spacing="5" fill="#8b94a8">КУЗНЯ ЗВУКУ · SOUND FORGE</text>
+  <text x="226" y="224" font-family="system-ui, Segoe UI, Roboto, sans-serif" font-size="18" fill="#f2ead9">Тихі діалоги — вперед · Quiet dialog, up front</text>
+
+  <g font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1" text-anchor="middle">
+    <rect x="224" y="252" width="88" height="30" rx="8" fill="#161d2b" stroke="#29d8ff" stroke-width="1.4"/>
+    <text x="268" y="272" fill="#29d8ff">HPF</text>
+    <rect x="324" y="252" width="88" height="30" rx="8" fill="#161d2b" stroke="#a78bfa" stroke-width="1.4"/>
+    <text x="368" y="272" fill="#a78bfa">M/S</text>
+    <rect x="424" y="252" width="88" height="30" rx="8" fill="#161d2b" stroke="#46e08c" stroke-width="1.4"/>
+    <text x="468" y="272" fill="#46e08c">EQ</text>
+    <rect x="524" y="252" width="88" height="30" rx="8" fill="#161d2b" stroke="#ff7a1a" stroke-width="1.4"/>
+    <text x="568" y="272" fill="#ff7a1a">COMP</text>
+    <rect x="624" y="252" width="88" height="30" rx="8" fill="#161d2b" stroke="#ff4d6d" stroke-width="1.4"/>
+    <text x="668" y="272" fill="#ff4d6d">LIM</text>
+  </g>
+
+  <line x1="820" y1="70" x2="820" y2="290" stroke="#2a3348" stroke-width="2"/>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#8b94a8">
+    <text x="838" y="124">IN</text>
+    <text x="838" y="236">OUT</text>
+  </g>
+
+  <path d="M886 110V130 M900 106V134 M914 112V128 M928 108V132 M942 104V136 M956 111V129 M970 109V131 M984 107V133 M998 72V168 M1012 68V172 M1026 76V164 M1040 70V170 M1054 82V158 M1068 108V132 M1082 110V130 M1096 105V135 M1110 111V129 M1124 107V133 M1138 109V131 M1152 70V170 M1166 74V166 M1180 68V172 M1194 80V160 M1208 106V134"
+        stroke="#8b94a8" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M886 212V252 M900 210V254 M914 213V251 M928 211V253 M942 209V255 M956 212V252 M970 211V253 M984 210V254 M998 202V262 M1012 201V263 M1026 203V261 M1040 202V262 M1054 204V260 M1068 210V254 M1082 212V252 M1096 209V255 M1110 213V251 M1124 210V254 M1138 211V253 M1152 201V263 M1166 203V261 M1180 201V263 M1194 204V260 M1208 210V254"
+        stroke="url(#ember)" stroke-width="6" stroke-linecap="round" fill="none"/>
+
+  <text x="1208" y="296" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#ffc233">33 dB → 7 dB</text>
+</svg>
