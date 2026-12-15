@@ -4,28 +4,26 @@
 
 <br>
 
-![Version](https://img.shields.io/badge/version-0.4.0-ff7a1a?style=flat-square)
-![Browser](https://img.shields.io/badge/Brave-Chrome-46e08c?style=flat-square)
+![Version](https://img.shields.io/badge/version-0.4.2-ff7a1a?style=flat-square)
+![Brave/Chrome](https://img.shields.io/badge/Brave-Chrome-46e08c?style=flat-square)
 ![UI](https://img.shields.io/badge/UI-UA%20%2F%20EN-a78bfa?style=flat-square)
 ![Telemetry](https://img.shields.io/badge/telemetry-none-46e08c?style=flat-square)
-![Free](https://img.shields.io/badge/price-free-ffc233?style=flat-square)
-[![Stars](https://img.shields.io/github/stars/Gold-88/MidForge?style=flat-square&color=ffc233)](https://github.com/Gold-88/MidForge/stargazers)
+![Price](https://img.shields.io/badge/price-free-ffc233?style=flat-square)
+![Stars](https://img.shields.io/github/stars/Gold-88/MidForge?style=flat-square&color=ffc233)
 
-**🇺🇦 [Українська](#ua) · 🇬🇧 [English](#en)**
+🇺🇦 [Українська](#ua) · 🇬🇧 [English](#en)
 
-**Тихі діалоги — вперед, гучні вибухи — під контроль.**
-**Quiet dialog up front, loud explosions under control.**
+**Тихі діалоги — вперед, гучні вибухи — під контроль.**<br>
+*Quiet dialog up front, loud explosions under control.*
 
 </div>
 
----
-
 ## 📸 Скріншоти / Screenshots
 
-<!-- Поклади у папку docs/screenshots/ три файли:
+<!-- Поклади у папку docs/screenshot/ три файли:
      popup-uk.png  — попап українською, обробка увімкнена, активний пресет
      popup-en.png  — той самий попап після перемикання на EN
-     support.png   — відкрита панель «Підтримати» (PayPal + Monobank) -->
+     support.png   — відкрита панель «Підтримати» (BTC + Monobank) -->
 
 <table>
   <tr>
@@ -40,16 +38,15 @@
   </tr>
 </table>
 
----
-
 <a id="ua"></a>
+
 ## 🇺🇦 Українська
 
 ### Що це
 
-**MidForge** — розширення для Brave та Chrome, яке вирівнює звук у браузері: підтягує тихий переклад і діалоги та м'яко приборкує музику й вибухи. Дивишся кіно вночі — і більше не смикаєш гучність щодві хвилини.
+MidForge — розширення для Brave та Chrome, яке вирівнює звук у браузері: підтягує тихий переклад і діалоги та м'яко приборкує музику й вибухи. Дивишся кіно вночі — і більше не смикаєш гучність що дві хвилини.
 
-Уся обробка відбувається **локально на твоєму пристрої**, у реальному часі. Жодних хмар, жодної телеметрії, жодних мережевих запитів — звук нікуди не надсилається й не записується.
+Уся обробка відбувається локально на твоєму пристрої, у реальному часі. Жодних хмар, жодної телеметрії, жодних мережевих запитів — звук нікуди не надсилається й не записується.
 
 **Безкоштовно. Без реклами. Без підписок.**
 
@@ -62,49 +59,48 @@
 - 🎛 **5 готових пресетів** + власні, що запам'ятовуються між сесіями
 - 📊 **Живі індикатори** компресора, лімітера й вихідного рівня
 - 🌐 **Українська та англійська** — перемикання одразу, без перезавантаження
-- 🔒 Працює і на сайтах із захищеним відео, де звичайні еквалайзери замовкають
-- ⚡ Затримка ~10–25 мс — губи не відстають від голосу
+- 🔒 **Працює і на сайтах із захищеним відео**, де звичайні еквалайзери замовкають
+- ⚡ **Затримка ~10–25 мс** — губи не відстають від голосу
 
 ### Встановлення
 
-1. Завантаж **`MidForge.zip`** зі сторінки [Releases](https://github.com/Gold-88/MidForge/releases).
+1. Завантаж `MidForge.zip` зі сторінки [Releases](https://github.com/Gold-88/MidForge/releases).
 2. Розпакуй у постійну папку (наприклад `E:\MidForge`) — браузер працюватиме прямо з неї, тому не видаляй її.
 3. Відкрий `brave://extensions` або `chrome://extensions`.
-4. Увімкни **«Режим розробника»**.
-5. Натисни **«Завантажити розпаковане розширення»** й вибери розпаковану папку.
+4. Увімкни «Режим розробника».
+5. Натисни «Завантажити розпаковане розширення» й вибери розпаковану папку.
 6. Закріпи іконку MidForge на панелі (пазл 🧩 → 📌).
 
-*Розширення поширюється готовим пакунком — збирати нічого не потрібно.*
-*Скоро — у Chrome Web Store, тоді встановлення буде в один клік.*
+Розширення поширюється готовим пакунком — збирати нічого не потрібно. Скоро — у Chrome Web Store, тоді встановлення буде в один клік.
 
 ### Користування
 
 1. Відкрий вкладку з відео чи музикою.
-2. Клікни іконку MidForge → **«Увімкнути»**.
+2. Клікни іконку MidForge → «Увімкнути».
 3. Обери пресет або крути повзунки — зміни чути одразу.
 4. Свої налаштування збережи як пресет (назва + 💾). Останній стан і вибраний профіль запам'ятовуються автоматично.
-5. **«Пасстру»** — миттєве порівняння з оригіналом.
+5. «Пасстру» — миттєве порівняння з оригіналом.
 
 ### Як обробляється звук
 
 <img src="docs/chain.svg" alt="Ланцюжок обробки MidForge" width="100%">
 
-Гул прибирається, голос із центру виходить вперед, смуга розбірливості підсвічується, тихе підтягується вгору, піки м'яко стискаються, а лімітер тримає стелю. На тестовому сигналі різниця між тихим діалогом і вибухом **зменшується з 33 дБ до ~7 дБ** — без кліпінгу й хрипу.
+Гул прибирається, голос із центру виходить вперед, смуга розбірливості підсвічується, тихе підтягується вгору, піки м'яко стискаються, а лімітер тримає стелю. На тестовому сигналі різниця між тихим діалогом і вибухом зменшується з 33 дБ до ~7 дБ — без кліпінгу й хрипу.
 
 ### Пресети
 
 | Пресет | Для чого |
-|---|---|
-| **Діалоги + (базовий)** | Голос вперед, вибухи приборкані — універсальний старт |
-| **Нічний режим** | Тихий перегляд уночі: сильне стиснення, боки притиснуті |
-| **Кінозал (м'яко)** | М'яка динаміка, сцена майже недоторкана — для кіно |
-| **Новини / подкаст** | Максимум розбірливості мови, гул і боки прибрані |
-| **Нейтрально** | Майже без обробки: працює лише захисний лімітер |
+| --- | --- |
+| Діалоги + (базовий) | Голос вперед, вибухи приборкані — універсальний старт |
+| Нічний режим | Тихий перегляд уночі: сильне стиснення, боки притиснуті |
+| Кінозал (м'яко) | М'яка динаміка, сцена майже недоторкана — для кіно |
+| Новини / подкаст | Максимум розбірливості мови, гул і боки прибрані |
+| Нейтрально | Майже без обробки: працює лише захисний лімітер |
 
 ### Параметри
 
 | Параметр | Діапазон | За замовчуванням |
-|---|---|---|
+| --- | --- | --- |
 | Зріз низів (HPF) | 20–250 Гц | 80 Гц |
 | Центр / голос | −12…+12 дБ | +2 дБ |
 | Боки / музика | −24…+6 дБ | −2 дБ |
@@ -133,16 +129,15 @@ MidForge не збирає, не зберігає на серверах і не 
 - [ ] Гарячі клавіші для пасстру й пресетів
 - [ ] Обмін пресетами між друзями
 
----
-
 <a id="en"></a>
+
 ## 🇬🇧 English
 
 ### What it is
 
-**MidForge** is a Brave / Chrome extension that levels the sound in your browser: it lifts quiet dubbing and dialogue while gently taming music and explosions. Watch a movie at night without touching the volume knob every two minutes.
+MidForge is a Brave / Chrome extension that levels the sound in your browser: it lifts quiet dubbing and dialogue while gently taming music and explosions. Watch a movie at night without touching the volume knob every two minutes.
 
-Everything is processed **locally on your device**, in real time. No cloud, no telemetry, no network requests — your audio is never uploaded or recorded.
+Everything is processed locally on your device, in real time. No cloud, no telemetry, no network requests — your audio is never uploaded or recorded.
 
 **Free. No ads. No subscriptions.**
 
@@ -155,49 +150,48 @@ Everything is processed **locally on your device**, in real time. No cloud, no t
 - 🎛 **5 built-in presets** plus your own, remembered between sessions
 - 📊 **Live meters** for compressor, limiter and output level
 - 🌐 **Ukrainian and English** — switched instantly, no reload
-- 🔒 Works on sites with protected video where ordinary equalizers fall silent
-- ⚡ About 10–25 ms of latency — lips stay in sync
+- 🔒 **Works on sites with protected video** where ordinary equalizers fall silent
+- ⚡ **About 10–25 ms of latency** — lips stay in sync
 
 ### Install
 
-1. Download **`MidForge.zip`** from the [Releases](https://github.com/Gold-88/MidForge/releases) page.
+1. Download `MidForge.zip` from the [Releases](https://github.com/Gold-88/MidForge/releases) page.
 2. Unpack it into a permanent folder (for example `E:\MidForge`) — the browser runs it from there, so keep the folder.
 3. Open `brave://extensions` or `chrome://extensions`.
-4. Enable **Developer mode**.
-5. Click **Load unpacked** and select the unpacked folder.
+4. Enable Developer mode.
+5. Click Load unpacked and select the unpacked folder.
 6. Pin the MidForge icon to the toolbar (puzzle 🧩 → 📌).
 
-*The extension ships as a ready-made package — nothing to build.*
-*Coming to the Chrome Web Store soon, then it will be a one-click install.*
+The extension ships as a ready-made package — nothing to build. Coming to the Chrome Web Store soon, then it will be a one-click install.
 
 ### Usage
 
 1. Open a tab with video or music.
-2. Click the MidForge icon → **Enable**.
+2. Click the MidForge icon → Enable.
 3. Pick a preset or move the sliders — changes are audible immediately.
 4. Save your own profile (name + 💾). The last state and the applied preset are remembered automatically.
-5. **Bypass** gives an instant A/B against the original.
+5. Bypass gives an instant A/B against the original.
 
 ### How the sound is processed
 
 <img src="docs/chain.svg" alt="MidForge signal chain" width="100%">
 
-Rumble is removed, the center voice steps forward, the intelligibility band is lifted, quiet parts are pulled up, peaks are softly squeezed, and the limiter holds the ceiling. On a test signal the gap between quiet dialogue and an explosion **shrinks from 33 dB to about 7 dB** — with no clipping and no harshness.
+Rumble is removed, the center voice steps forward, the intelligibility band is lifted, quiet parts are pulled up, peaks are softly squeezed, and the limiter holds the ceiling. On a test signal the gap between quiet dialogue and an explosion shrinks from 33 dB to about 7 dB — with no clipping and no harshness.
 
 ### Presets
 
 | Preset | What it is for |
-|---|---|
-| **Dialog + (default)** | Voice forward, explosions tamed — a solid starting point |
-| **Night mode** | Quiet late-night watching: heavy compression, sides pushed down |
-| **Cinema (gentle)** | Soft dynamics, the stage almost untouched — made for movies |
-| **News / podcast** | Maximum speech clarity, rumble and sides cleaned away |
-| **Neutral** | Almost no processing: only the safety limiter is working |
+| --- | --- |
+| Dialog + (default) | Voice forward, explosions tamed — a solid starting point |
+| Night mode | Quiet late-night watching: heavy compression, sides pushed down |
+| Cinema (gentle) | Soft dynamics, the stage almost untouched — made for movies |
+| News / podcast | Maximum speech clarity, rumble and sides cleaned away |
+| Neutral | Almost no processing: only the safety limiter is working |
 
 ### Parameters
 
 | Parameter | Range | Default |
-|---|---|---|
+| --- | --- | --- |
 | Low cut (HPF) | 20–250 Hz | 80 Hz |
 | Center / voice | −12…+12 dB | +2 dB |
 | Sides / music | −24…+6 dB | −2 dB |
@@ -230,27 +224,34 @@ MidForge does not collect, store on servers, or share any personal data. Audio i
 
 <div align="center">
 
-## ☕ Підтримати проєкт / Support the project
+### ☕ Підтримати проєкт / Support the project
 
 <img src="docs/icon.svg" width="72" alt="MidForge">
 
-**MidForge нічого не коштує і нічого не продає.**
-**MidForge costs nothing and sells nothing.**
+**MidForge нічого не коштує і нічого не продає.**<br>
+*MidForge costs nothing and sells nothing.*
 
-Це просто безкоштовна річ, зроблена для себе й для людей. Якщо вона зробила твоє кіно кращим — кава буде дуже доречі 😉
+Це просто безкоштовна річ, зроблена для себе й для людей. Якщо вона зробила твоє кіно кращим — кава буде дуже доречі 😉<br>
 It is simply a free thing made for myself and for people. If it made your movies better — a coffee is always welcome 😉
 
-[![PayPal](https://img.shields.io/badge/PayPal-Donate-29d8ff?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate?business=afinys%40yahoo.com&currency_code=USD&item_name=MidForge)
+<table>
+  <tr>
+    <td align="center"><b>₿ Bitcoin (BTC)</b></td>
+    <td align="center"><b>💳 Monobank</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="extension/btc.png" width="180" alt="Bitcoin QR"></td>
+    <td align="center"><a href="https://send.monobank.ua/jar/31JuRGNfjW"><img src="extension/qr-code_banka.png" width="180" alt="Monobank jar QR"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><code>3NoUjHyCrVTspf5VNjb3vPMC8N9tJ1A9zY</code></td>
+    <td align="center">
+      <a href="https://send.monobank.ua/jar/31JuRGNfjW">Відкрити банку / Open the jar ↗</a><br>
+      <code>4874 1000 3677 5800</code>
+    </td>
+  </tr>
+</table>
 
-**💳 Monobank**
-
-```
-4441 1110 4765 4532
-```
-
-<br>
-
-[![Codeberg](https://img.shields.io/badge/Codeberg-gold88-46e08c?style=flat-square&logo=codeberg&logoColor=white)](https://codeberg.org/gold88/)
 [![GitHub](https://img.shields.io/badge/GitHub-Gold--88%2FMidForge-ffb347?style=flat-square&logo=github&logoColor=black)](https://github.com/Gold-88/MidForge)
 
 <sub>Дякую за підтримку · Thanks for your support 🔥</sub>
